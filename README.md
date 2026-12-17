@@ -4,26 +4,27 @@
 
 ## 설치
 
-저장소를 전역 스킬 폴더에 `coding-trainer`라는 이름으로 내려받습니다.
+Claude Code 안에서 마켓플레이스를 추가하고 플러그인을 설치합니다.
 
-```bash
-git clone https://github.com/kyerimrim/coding-trainer.git ~/.claude/skills/coding-trainer
+```
+/plugin marketplace add kyerimrim/coding-trainer
+/plugin install coding-trainer@coding-trainer
 ```
 
-Windows에서는 `C:\Users\<사용자>\.claude\skills\coding-trainer\`에 `SKILL.md`가 놓이면 됩니다. 설치 후 새 세션을 열면 `/coding-trainer`가 목록에 나타납니다.
+설치 후 새 세션을 열면 `/coding-trainer:coding-trainer`가 목록에 나타납니다.
 
 ## 사용법
 
-실습 파일을 만들고 싶은 작업 경로로 이동한 뒤 실행합니다.
+실습 파일을 만들고 싶은 작업 경로로 이동한 뒤 실행합니다. 플러그인으로 설치하면 호출 이름 앞에 플러그인 이름이 붙습니다.
 
 ```
-/coding-trainer <파일 경로> [초급|중급]
+/coding-trainer:coding-trainer <파일 경로> [초급|중급]
 ```
 
 예시:
 
 ```
-/coding-trainer notes/groq.md 중급
+/coding-trainer:coding-trainer notes/groq.md 중급
 ```
 
 - 난이도를 생략하면 `초급`입니다.
